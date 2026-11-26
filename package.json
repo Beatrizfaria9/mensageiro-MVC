@@ -1,0 +1,25 @@
+{
+  "name": "mensageiro-mvc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Beatrizfaria9/mensageiro-MVC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Beatrizfaria9/mensageiro-MVC/issues"
+  },
+  "homepage": "https://github.com/Beatrizfaria9/mensageiro-MVC#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
